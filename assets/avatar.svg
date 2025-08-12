@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'>
+  <defs><linearGradient id='g' x1='0' x2='1'><stop stop-color='#7cddff'/><stop offset='1' stop-color='#b794ff'/></linearGradient></defs>
+  <rect width='200' height='200' rx='100' fill='#0f1624'/>
+  <circle cx='100' cy='80' r='36' fill='url(#g)'/>
+  <rect x='44' y='122' width='112' height='50' rx='25' fill='#1b2744'/>
+</svg>

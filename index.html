@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aashish Singh Bisht — Portfolio</title>
+  <meta name="description" content="Portfolio of Aashish Singh Bisht — Backend-focused Software Engineer (Flask, GCP, RN)" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative background shapes -->
+  <div class="bg-shape bg-1"></div>
+  <div class="bg-shape bg-2"></div>
+  <div class="bg-shape bg-3"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="brand" aria-label="Home">ASB<span>•dev</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" data-state="closed">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section-pad">
+      <div class="container hero-inner glass">
+        <div class="hero-text">
+          <h1>Hi, I’m <span class="accent">Aashish</span></h1>
+          <p class="subtitle">Backend‑focused Software Engineer • Python/Flask • React Native • GCP</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">See Projects</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+            <a class="btn link" href="assets/Aashish_Singh_Bisht_Resume.pdf" download>Download Resume</a>
+          </div>
+          <ul class="quick-list">
+            <li>Search, analytics, and security systems in production</li>
+            <li>Deployed on Google Cloud (Cloud Run/App Engine) & Docker</li>
+            <li>Pragmatic, product‑minded engineering</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <img src="assets/avatar.svg" class="avatar" alt="Avatar illustration" />
+          <div class="pill-row">
+            <span class="pill">Flask</span>
+            <span class="pill">GCP</span>
+            <span class="pill">React Native</span>
+            <span class="pill">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section-pad">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title">About Me</h2>
+          <p>
+            I’m a backend‑leaning engineer with ~2 years of experience shipping features across search,
+            analytics and platform security. I build with <strong>Python (Flask)</strong>, vanilla JS, and
+            <strong>React Native</strong>, and deploy to <strong>GCP</strong> with Docker when needed.
+          </p>
+          <p>
+            I like clean code, observable systems, and small iterations that move product metrics.
+            Currently exploring advanced AI tooling and sharpening system design.
+          </p>
+          <div class="chip-row">
+            <span class="chip">Python</span>
+            <span class="chip">Flask</span>
+            <span class="chip">Typesense</span>
+            <span class="chip">Docker</span>
+            <span class="chip">GCP</span>
+            <span class="chip">React Native</span>
+          </div>
+        </div>
+        <aside class="side-card glass">
+          <h3>Highlights</h3>
+          <ul class="ticks">
+            <li>Cut “no‑result” searches from 45% → 10% with Typesense + UX</li>
+            <li>Built real‑time admin tooling & access controls for 7k+ items</li>
+            <li>Released a production RN app (auth, offline, printing, perms)</li>
+          </ul>
+          <a class="btn small" href="assets/Aashish_Singh_Bisht_Resume.pdf" download>Resume PDF</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section-pad alt">
+      <div class="container">
+        <h2 class="section-title">Work Experience</h2>
+
+        <article class="card">
+          <div class="card-head">
+            <h3 class="card-title">Software Development Engineer — Tummee (Yoga‑tech)</h3>
+            <span class="date">Jul 2023 — Present</span>
+          </div>
+          <p class="card-sub">Serving 100K+ global users with personalized practice tools</p>
+          <ul class="bullets">
+            <li><strong>Platform Search:</strong> Integrated Typesense (fuzzy + multi‑lang) and re‑worked search UX, boosting search success by 35%.</li>
+            <li><strong>Mobile App:</strong> Shipped RN (WebView) app incl. Google Sign‑In, offline, printing; led testing & Play Store go‑live.</li>
+            <li><strong>Security & Ops:</strong> Built admin dashboards and granular access controls for 7,000+ poses; added real‑time activity monitoring.</li>
+            <li><strong>Data‑driven UX:</strong> Instrumented funnels to cut friction and reduce drop‑offs on core features.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3 class="card-title">Education — B.Tech, Electrical Engineering</h3>
+            <span class="date">Punjab Engineering College (2019–2023)</span>
+          </div>
+          <ul class="bullets">
+            <li>CGPA: 8.04/10 · Coursework: DS & Web Tech</li>
+            <li>Volunteered with Images (NPO) for inclusive education</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects (data-driven) -->
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <div id="project-grid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-pad alt">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title">Contact Me</h2>
+          <p>Open to SDE‑1 / Backend roles. Best way to reach me is email — I’m quick to respond.</p>
+          <ul class="contact-list">
+            <li><a href="mailto:aashishbisht01@gmail.com">aashishbisht01@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/aashish-singh-bisht/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/KewlAashish" target="_blank" rel="noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+        <!-- FIND this block and replace it entirely -->
+        <form class="contact-form glass" name="contact-form" action="https://formspree.io/f/xayvgddj" method="POST">
+          <label>
+            <span>Name</span>
+            <input name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Tell me about the role or project…" required></textarea>
+          </label>
+
+          <!-- Optional extras -->
+          <input type="hidden" name="_subject" value="Portfolio contact" />
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" /> <!-- honeypot -->
+          <input type="hidden" name="_redirect" value="https://<your-username>.github.io/<your-repo>/?sent=1" />
+
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="brand-col">
+        <a class="brand" href="#">ASB<span>•dev</span></a>
+        <p class="muted">© <span id="year"></span> Aashish Singh Bisht</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://github.com/KewlAashish" target="_blank" aria-label="GitHub">
+          <img src="assets/github.svg" alt="" />
+        </a>
+        <a href="https://www.linkedin.com/in/aashish-singh-bisht/" target="_blank" aria-label="LinkedIn">
+          <img src="assets/linkedin.svg" alt="" />
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

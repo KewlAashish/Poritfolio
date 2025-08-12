@@ -1,0 +1,31 @@
+[
+  {
+    "name": "RealAnalytics — Full‑Stack Analytics Dashboard",
+    "description": "Track & visualize article engagement (clicks, time spent, browser/OS). REST APIs + Chart.js, deployed with Docker.",
+    "tags": [
+      "Flask",
+      "PostgreSQL",
+      "Docker",
+      "Chart.js"
+    ],
+    "repo": "https://github.com/KewlAashish/RealAnalytics"
+  },
+  {
+    "name": "Tummee RN App (WebView)",
+    "description": "Production RN app with Google Sign‑In, offline mode, printing & dynamic permissions. Led end‑to‑end testing & release.",
+    "tags": [
+      "React Native",
+      "Android",
+      "Play Store"
+    ]
+  },
+  {
+    "name": "Search Optimization with Typesense",
+    "description": "Fuzzy + multilingual search, query expansion & UX improvements. Reduced no‑result rate from 45% to 10%.",
+    "tags": [
+      "Typesense",
+      "Python",
+      "Product Analytics"
+    ]
+  }
+]
